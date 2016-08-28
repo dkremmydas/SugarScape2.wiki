@@ -12,7 +12,7 @@ Presently chapter II is fully implemented. In the future Chapter IV will be also
 
 The contents of the Wiki are:
 
-1. [https://github.com/dkremmydas/SugarScape2/wiki/Overview](Overview)
-2. Employed Object Oriented Programming Techniques
-3. Employed Repast Simphony features (how-to's)
-4. Extending / Modifying repast.simphony.demos.SugarScape2
+1. [Overview](https://github.com/dkremmydas/SugarScape2/wiki/Overview)
+2. [Employed Object Oriented Programming Techniques](https://github.com/dkremmydas/SugarScape2/wiki/Object-Oriented-Techniques)
+3. [Employed Repast Simphony features (how-to's)](https://github.com/dkremmydas/SugarScape2/wiki/Repast-Simphony-Features)
+4. [Extending / Modifying repast.simphony.demos.SugarScape2](https://github.com/dkremmydas/SugarScape2/wiki/Extending-or-modifying)
