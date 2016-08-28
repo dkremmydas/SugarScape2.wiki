@@ -5,4 +5,5 @@
 3. [Employed Repast Simphony features (how-to's)](https://github.com/dkremmydas/SugarScape2/wiki/Repast-Simphony-Features)
 4. [Extending / Modifying repast.simphony.demos.SugarScape2](https://github.com/dkremmydas/SugarScape2/wiki/Extending-or-modifying)
 
-(first page)[https://github.com/dkremmydas/SugarScape2/wiki]
+---
+[first page](https://github.com/dkremmydas/SugarScape2/wiki)
