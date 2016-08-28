@@ -10,3 +10,7 @@ An example of a movement rule modification is provided below:
 
 ##Adding behavior to agents or to landscape
 [TODO]
+
+
+##Writing a custom landscape loader
+[TODO]
