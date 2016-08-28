@@ -24,5 +24,5 @@ More on running the model's various RunConfs are given [here](#Instructions-on-r
 
 ##Related Projects
 
--http://sugarscape.sourceforge.net
--https://en.wikipedia.org/wiki/Sugarscape
++ http://sugarscape.sourceforge.net
++ https://en.wikipedia.org/wiki/Sugarscape
