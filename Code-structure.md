@@ -1,1 +1,0 @@
-How the code is structured: Folders (src, launchers, etc.) and Packages
