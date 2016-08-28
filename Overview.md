@@ -9,4 +9,4 @@ More on running the model's various RunConfs are given [here](runmodel).
 
 ##Code Structure
 
-##[[Instructions on running the model|runmodel]]
+##[[runmodel]]Instructions on running the model
