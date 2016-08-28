@@ -5,8 +5,8 @@ In order to do so, we utilize object oriented approach as much as possible in or
 
 Currently the following RunConfs are available.
 
-More on running the model's various RunConfs are given [here](Instructions on running the model).
+More on running the model's various RunConfs are given [here](runmodel).
 
 ##Code Structure
 
-##[Instructions on running the model]
+##[runmodel]:Instructions on running the model
