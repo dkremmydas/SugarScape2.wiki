@@ -1,5 +1,8 @@
 ##Changing an existent rule (movement, consumption, etc.)
-Each rule is a class that implements a specific interface. For example rules for moving agents should implement MovementAbility interface (GatheringAbility, ConsumptionAbility, etc.). In order to modify an existent rule, one should write a rule that implements the corresponding interface and then go to parameters.xml of the RunConf and modify the rule class.
-An example for the movement rule is provided below:
+Each rule is a class that implements a specific interface. For example rules for moving agents should implement MovementAbility interface (GatheringAbility, ConsumptionAbility, etc.). See the rules folders in the {.agents, .landscape} packages: <img width="154" alt="rules packages" src="https://cloud.githubusercontent.com/assets/13544631/18036398/0a3d0b04-6d72-11e6-9cd9-472511c00fbc.PNG">
+
+
+In order to modify an existent rule, one should write a rule that implements the corresponding interface and then go to parameters.xml of the RunConf and modify the rule class.
+An example of a movement rule modification is provided below:
 
 ##Adding behavior to agents or to landscape
