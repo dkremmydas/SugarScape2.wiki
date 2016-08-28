@@ -19,6 +19,10 @@ Currently the following RunConfs are available.
 More on running the model's various RunConfs are given [here](#Instructions-on-running-the-model).
 
 ##Code Structure
+The important folders are the following:
+
++ *src* folder contains the java code. The following packages are present: <img width="237" alt="package structure" src="https://cloud.githubusercontent.com/assets/13544631/18036287/0e04eb06-6d6f-11e6-97c4-3c4e6a3708a5.PNG">
++ *configurations* folder that contains information on the various RunConfs. More on the use of that folder can be found [here](https://github.com/dkremmydas/SugarScape2/wiki/Repast-Simphony-Features)
 
 ##Instructions on running the model
 In order to setup and run the model, please follow the below steps:
