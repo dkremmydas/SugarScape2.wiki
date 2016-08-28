@@ -4,6 +4,7 @@ A full implementation of the [Growing Artificial Societies](https://mitpress.mit
 In order to do so, we utilize object oriented approach as much as possible in order to progressively build the book's story. Also different *running configurations* (RunConfs) are used to present book's figures and discussion.
 
 Currently the following RunConfs are available.
+
 | Run Configuration                | Chapter / Pages | Description | Features                                                                                                                                                                                                                                                                                                             |
 |----------------------------------|-----------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | SugarScape2.Ch2-p30              | Ch.2, p 21 -30  |             | - For Landscape G (growback) rule select between between immediate growback and Ga rule (a is the regeneration rate)                                                                                                                                                                                                 |
@@ -26,6 +27,8 @@ Currently the following RunConfs are available.
 | SugarScape2.Ch4-p100             | Ch4, p.94 – 100 |             | A second commodity is introduce in the landscape (spice)                                                                                                                                                                                                                                                             |
 |                                  |                 |             | Agents have a welfare function                                                                                                                                                                                                                                                                                       |
 |                                  |                 |             | New movement rule (multicommodity movement rule)                                                                                                                     
+
+                                                                                       
 
 More on running the model's various RunConfs are given [here](#Instructions-on-running-the-model).
 
