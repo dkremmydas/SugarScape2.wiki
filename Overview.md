@@ -21,3 +21,8 @@ More on running the model's various RunConfs are given [here](#Instructions-on-r
 ##Code Structure
 
 ##Instructions on running the model
+
+##Related Projects
+
+-http://sugarscape.sourceforge.net
+-https://en.wikipedia.org/wiki/Sugarscape
