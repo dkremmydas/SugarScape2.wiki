@@ -3,6 +3,8 @@ A full implementation of the [Growing Artificial Societies](https://mitpress.mit
 
 In order to do so, we utilize object oriented approach as much as possible in order to progressively build the book's story. Also different *running configurations* (RunConfs) are used to present book's figures and discussion. Each RunConf is a preset run where various options are selected in order to confront to a book subsection discussion.
 
+Within every RunConf, the user can re-define the loading classes, the agent and landscape classes and any corresponding rules. All the above are defined in the configurations/{RunConf}/parameters.xml file.
+
 Currently the following RunConfs are available.
 
 | Run Configuration | Description | Features |
