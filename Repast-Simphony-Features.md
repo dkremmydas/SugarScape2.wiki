@@ -13,3 +13,7 @@ Here we provide instructions on how we created the "SugarScape2.Ch2-p30.rs" RunC
 ##Using a custom style to show agents with a heatmap
 
 ##Custom Aggregate Data Logger
+
+
+##Using an input file from a batch run
+/What is batch run in Repast / use [data](https://github.com/dkremmydas/SugarScape2/tree/master/data) folder/
