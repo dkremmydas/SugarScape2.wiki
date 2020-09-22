@@ -1,6 +1,6 @@
 Welcome to the repast.simphony.demos.SugarScape2 wiki!
 
-This is a full implementation of Sugarscape model (["Artificial World", Epstein & Axtell](https://www.amazon.com/Growing-Artificial-Societies-Science-Adaptive/dp/0262550253){:target="_blank"}) in Java under the Repast Simphony framework.
+This is a full implementation of Sugarscape model (["Artificial World", Epstein & Axtell](https://www.amazon.com/Growing-Artificial-Societies-Science-Adaptive/dp/0262550253)) in Java under the Repast Simphony framework.
 
 It has a threefold purpose:
 
