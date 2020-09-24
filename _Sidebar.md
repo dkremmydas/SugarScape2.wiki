@@ -2,7 +2,7 @@
 
 
 ###### Overview
-1. [Introduction](https://github.com/dkremmydas/SugarScape2/wiki/Introduction)
+1. [Introduction](https://github.com/dkremmydas/SugarScape2/wiki/Home)
 2. [Installation](https://github.com/dkremmydas/SugarScape2/wiki/How-to-install)
 3. [Browse and Understand the code](https://github.com/dkremmydas/SugarScape2/wiki/Browse-and-Reading-the-Code)
 
