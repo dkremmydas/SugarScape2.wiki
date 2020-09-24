@@ -8,7 +8,11 @@
 
 
 ###### Code Details
-1. 
+1. Important classes
+
+2. Interaction with external environment
+
+3. Extending Sugarscape2
 
 
 ###### Appendix

@@ -12,20 +12,18 @@ Our implementation replicates the original properties and rules of the SugarAgen
 |4   |Spice metabolism, Spice holding   |*Agents:*<br/> [T]rade   |Welfare estimation   |
 
 
+The implementation also replicates several charts that are found in the book. For this several 'Repast simphony launchers' can be started. In the following table we give their list:
 
 
 
-Currently the following RunConfs are available.
-
-| Run Configuration | Description | Features |
+| Launcher | Description | Features |
 |---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SugarScape2.Ch2-p30 | Chapter 2, pages 21 -30. G and M rule are implemented and the relevant figures of the book are reproduced. Additional rules that more accurately represent the agent's behavior are created (Consumption, Death, Vision rules), altough not explicitly present in the book. | Agents' position on the grid, time series of population, mean agent vision/metabolism |
-| SugarScape2.Ch2-p30.Batch | Chapter 2, pages 21 -30. A batch configuration to make different replications for various metabolisms and vision settings and get a text file for further data analysis | Figure II-5 (p.31) is replicated |
-| SugarScape2.Ch2-p37 | Chapter 2, pages 32 - 37. The R (replacement) rule is implemented and the wealth distribution of the population is discussed | The real time position of the agents in the grid is augmented with a heatmap color, showing their wealth /  The wealth distribution (Animation II-3) is replicated / The Gini index of the sugar wealth is provided as a time series figure |
-| SugarScape2.Ch2-p41 | Chapter 2, pages 37 - 41. The social network of neighbours is discusses | Real time animation of neighbour social networks |
-| SugarScape2.Ch2-p42 | Chapter 2, page 42. Agents are arranged in the lower left square of the grid | Animation II-6 is reproduced |
-| SugarScape2.Ch2-p44 | Chapter 2, pages 44-45. Seasonality in growback rule is introduced. |  |
-| SugarScape2.Ch2-p50 | Chapter 2, pages. 45 – 50. Pollution is introduced. | Rules P, new M and D implemented / A display showing the accumulation of pollution. |
+| p30 | Chapter 2, pages 21 -30. G and M rule are implemented and the relevant figures of the book are reproduced. Additional rules that more accurately represent the agent's behavior are created (Consumption, Death, Vision rules), altough not explicitly present in the book. | Agents' position on the grid, time series of population, mean agent vision/metabolism |
+| p38 | Chapter 2, pages 32 - 37. The R (replacement) rule is implemented and the wealth distribution of the population is discussed | The real time position of the agents in the grid is augmented with a heatmap color, showing their wealth /  The wealth distribution (Animation II-3) is replicated / The Gini index of the sugar wealth is provided as a time series figure |
+| p41 | Chapter 2, pages 37 - 41. The social network of neighbours is discusses | Real time animation of neighbour social networks |
+| p42 | Chapter 2, page 42. Agents are arranged in the lower left square of the grid | Animation II-6 is reproduced |
+| p44 | Chapter 2, pages 44-45. Seasonality in growback rule is introduced. |  |
+| p50 | Chapter 2, pages. 45 – 50. Pollution is introduced. | Rules P, new M and D implemented / A display showing the accumulation of pollution. |
                                                                                        
 
 
