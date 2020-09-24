@@ -7,9 +7,9 @@ Our implementation replicates the original properties and rules of the SugarAgen
 
 |Chapter   |Agent Properties   |Original Rules   |Additional Rules   |
 |:---:|:---:|---|---|
-|2   |Vision, Age   |*Agents:* [M]ovement<br/><br/>*Space:* [G]rowback, [R]eplacement, [P]ollution formation, Pollution [D]iffusion  |*Agents:* Vision, Death, Gather   |
+|2   |Vision, Age, Sugar metabolism, Sugar holding   |*Agents:* [M]ovement<br/><br/>*Space:* [G]rowback, [R]eplacement, [P]ollution formation, Pollution [D]iffusion  |*Agents:* Vision, Death, Gather   |
 |3   | Sex, Childbearing age range, Cultural tag  |*Agents:*<br/> [S]ex, [I]nheritance, [C]ultural transmission, [C]ombat   |   |
-|4   |   |*Agents:*<br/> [T]rade   |Welfare estimation   |
+|4   |Spice metabolism, Spice holding   |*Agents:*<br/> [T]rade   |Welfare estimation   |
 
 
 
