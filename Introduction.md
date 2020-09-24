@@ -3,11 +3,15 @@ This is a full implementation of the <a href="https://mitpress.mit.edu/books/gro
 
 Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the agents and the space are written in a clear object oriented way. The features offered by Repast simphonny framework are also utilized and many graphs of the book are replicated. Extending the model (altering behavior, showing new graphs, etc.) is straightforward.
 
-|Chapter   |Properties   |Rules   |Graphs   |
+Our implementation replicates the original properties and rules of the SugarAgents and the SugarSpace (see table below). However we disintegrate further certain rules. For example the original [M]ovement rule is splitted into the Vision, Gather, Move and Death rules.
+
+|Chapter   |Agent Properties   |Original Rules   |Additional Rules   |
 |:---:|:---:|---|---|
-|2   |   |*Agents:* **M**ovement<br/><br/>*Space:* **G**rowback, **R**eplacement, **P**ollution formation, Pollution **D**iffusion  |   |
-|3   |   |*Agents:*<br/> **Sex**, **I**nheritance, **C**ultural transmission, **C**ombat   |   |
-|4   |   |*Agents:*<br/> **T**rade   |   |
+|2   |Vision, Age   |*Agents:* [M]ovement<br/><br/>*Space:* [G]rowback, [R]eplacement, [P]ollution formation, Pollution [D]iffusion  |*Agents:* Vision, Death, Gather   |
+|3   | Sex, Childbearing age range, Cultural tag  |*Agents:*<br/> [S]ex, [I]nheritance, [C]ultural transmission, [C]ombat   |   |
+|4   |   |*Agents:*<br/> [T]rade   |Welfare estimation   |
+
+
 
 
 
