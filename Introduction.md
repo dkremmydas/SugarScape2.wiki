@@ -1,11 +1,15 @@
-## Introduction
+
 This is a full implementation of the <a href="https://mitpress.mit.edu/books/growing-artificial-societies" target="_blank">Growing Artificial Societies</a> of Joschua M. Epstein and Robert L. Axtell using <a href="https://repast.github.io/" target="_blank">Repast Simphony</a>. 
 
-Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the 
+Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the agents and the space are written in a clear object oriented way. The features offered by Repast simphonny framework are also utilized and many graphs of the book are replicated. Extending the model (altering behavior, showing new graphs, etc.) is straightforward.
 
-In order to do so, we utilize object oriented approach as much as possible in order to progressively build the book's story. Also different *running configurations* (RunConfs) are used to present book's figures and discussion. Each RunConf is a preset run where various options are selected in order to confront to a book subsection discussion.
+|Chapter   |Properties   |Rules   |Graphs   |
+|:---:|:---:|---|---|
+|2   |   |*Agents:* **M**ovement<br/><br/>*Space:* **G**rowback, **R**eplacement, **P**ollution formation, Pollution **D**iffusion  |   |
+|3   |   |*Agents:*<br/> **Sex**, **I**nheritance, **C**ultural transmission, **C**ombat   |   |
+|4   |   |*Agents:*<br/> **T**rade   |   |
 
-Within every RunConf, the user can re-define the loading classes, the agent and landscape classes and any corresponding rules. All the above are defined in the configurations/{RunConf}/parameters.xml file.
+
 
 Currently the following RunConfs are available.
 
