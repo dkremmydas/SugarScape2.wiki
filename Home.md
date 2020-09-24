@@ -26,8 +26,3 @@ The implementation also replicates several charts that are found in the book. Fo
 | p50 | Chapter 2, pages. 45 – 50. Pollution is introduced. | Rules P, new M and D implemented / A display showing the accumulation of pollution. |
                                                                                        
 
-
-##Related Projects
-
-+ http://sugarscape.sourceforge.net
-+ https://en.wikipedia.org/wiki/Sugarscape
