@@ -1,16 +1,17 @@
 
 This is a full implementation of the <a href="https://mitpress.mit.edu/books/growing-artificial-societies" target="_blank">Growing Artificial Societies</a> of Joschua M. Epstein and Robert L. Axtell using <a href="https://repast.github.io/" target="_blank">Repast Simphony</a>. 
 
-Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the agents and the space are written in a clear object oriented way. The features offered by Repast simphonny framework are also utilized and many graphs of the book are replicated. Extending the model (altering behavior, showing new graphs, etc.) is straightforward.
+Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the agents and the space are written in a clear object oriented way. Code is easily extendable (altering or writing new behavior, showing new graphs, etc.).
 
-Our implementation replicates the original properties and rules of the SugarAgents and the SugarSpace (see table below). However we disintegrate further certain rules. For example the original [M]ovement rule is splitted into the Vision, Gather, Move and Death rules.
+Our implementation replicates the original properties and rules of the SugarAgents and the SugarSpace (see table below). However we have disintegrated  certain rules. For example the original [M]ovement rule is splitted into the Vision, Gather, Move and Death rules. Tha application of rules and properties from chapter to chapter is cumulative. This means that agents of chapter 3 follow also te rules of Chapter 2, etc.
+
+The set of agent properties and rules is given below:
 
 |Chapter   |Agent Properties   |Original Rules   |Additional Rules   |
 |:---:|:---:|---|---|
 |2   |Vision, Age, Sugar metabolism, Sugar holding   |*Agents:* [M]ovement<br/><br/>*Space:* [G]rowback, [R]eplacement, [P]ollution formation, Pollution [D]iffusion  |*Agents:* [V]ision, [D]eath, [G]ather   |
 |3   | Sex, Childbearing age range, Cultural tag  |*Agents:*<br/> [S]ex, [I]nheritance, [K]ultural transmission, [C]ombat   |   |
 |4   |Spice metabolism, Spice holding   |*Agents:*<br/> [T]rade   |[W]elfare estimation   |
-
 
 <br/>
 The implementation also replicates several charts that are found in the book. For this several 'Repast simphony launchers' can be started, as follows: <br/>
