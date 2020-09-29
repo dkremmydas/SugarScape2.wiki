@@ -12,15 +12,16 @@ Our implementation replicates the original properties and rules of the SugarAgen
 |4   |Spice metabolism, Spice holding   |*Agents:*<br/> [T]rade   |Welfare estimation   |
 
 
+<br/>
 The implementation also replicates several charts that are found in the book. For this several 'Repast simphony launchers' can be started. In the following table we give their list:
 
 
 
-| Launcher | Description | Features |
-|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| p30 | Chapter 2, pages 21 -30. G and M rule are implemented and the relevant figures of the book are reproduced. Additional rules that more accurately represent the agent's behavior are created (Consumption, Death, Vision rules), altough not explicitly present in the book. | Agents' position on the grid, time series of population, mean agent vision/metabolism |
-| p38 | Chapter 2, pages 32 - 37. The R (replacement) rule is implemented and the wealth distribution of the population is discussed | The real time position of the agents in the grid is augmented with a heatmap color, showing their wealth /  The wealth distribution (Animation II-3) is replicated / The Gini index of the sugar wealth is provided as a time series figure |
-| p41 | Chapter 2, pages 37 - 41. The social network of neighbours is discusses | Real time animation of neighbour social networks |
+| Launcher | Description | Features | Sample video |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----|
+| p30 | Chapter 2:  G and M rules. <br/> | Charts on Distribution of Sugar Wealth; Evolution og Gini coefficient; Evolution of ean Vision and Metabolism |<a href="https://youtu.be/ipxyEkUDVng" target="blank">https://youtu.be/ipxyEkUDVng</a>
+| p37 | Chapter 2: G, M and R | Coloring of agents according to their sugar welath; All charts of p30 | <a href="https://youtu.be/13tvxLi7Ogk" target="blank">https://youtu.be/13tvxLi7Ogk</a>
+| p41 | Chapter 2: G, M and R | Animation of neighbours' social networks | <a href="https://youtu.be/JRrJ_UcF5ts" target="blank">https://youtu.be/JRrJ_UcF5ts</a>
 | p42 | Chapter 2, page 42. Agents are arranged in the lower left square of the grid | Animation II-6 is reproduced |
 | p44 | Chapter 2, pages 44-45. Seasonality in growback rule is introduced. |  |
 | p50 | Chapter 2, pages. 45 – 50. Pollution is introduced. | Rules P, new M and D implemented / A display showing the accumulation of pollution. |
