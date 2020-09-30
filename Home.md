@@ -3,7 +3,7 @@ This is a full implementation of the <a href="https://mitpress.mit.edu/books/gro
 
 Currently chapters 2, 3 and 4 have been fully implemented. For each chapter the rules of the agents and the space are written in a clear object oriented way. Code is easily extendable (altering or writing new behavior, showing new graphs, etc.).
 
-Our implementation replicates the original properties and rules of the SugarAgents and the SugarSpace (see table below). However we have disintegrated  certain rules. For example the original [M]ovement rule is splitted into the Vision, Gather, Move and Death rules. Tha application of rules and properties from chapter to chapter is cumulative. This means that agents of chapter 3 follow also te rules of Chapter 2, etc.
+Our implementation replicates the original properties and rules of the SugarAgents and the SugarSpace (see table below). However we have disintegrated  certain rules. For example the original [M]ovement rule is splitted into the Vision, Gather, Move and Death rules. Tha application of rules and properties from chapter to chapter is cumulative. This means that agents of chapter 3 follow also the rules of Chapter 2, etc.
 
 The set of agent properties and rules is given below:
 
