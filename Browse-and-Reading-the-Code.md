@@ -11,11 +11,15 @@ There are five packages, each one containing code specific to:
 
 
 
-###SugarAgents
+### SugarAgents
 
-There is one agent class for each chapter, named as *SugarAgent_chX*. Each chapter's agent class extends the previous chapter's one. Thus *SugarAgent_ch4*, extends the *ugarAgent_ch3* that in turn extends *SugarAgent_ch2*. In this way, all properties found in the initial chapter 2 agent, are also found in the subsequent chapters. For instance, the property *age* is defined in chapter 2, but it is also available to the subsequent chapters through the aforementioned class inheritance.
+<p>There is one agent class for each chapter, named as *SugarAgent_chX*. Each chapter's agent class extends the previous chapter's one. Thus *SugarAgent_ch4*, extends the *ugarAgent_ch3* that in turn extends *SugarAgent_ch2*. In this way, all properties found in the initial chapter 2 agent, are also found in the subsequent chapters. For instance, the property *age* is defined in chapter 2, but it is also available to the subsequent chapters through the aforementioned class inheritance.
 
-<img src="https://user-images.githubusercontent.com/13544631/94682967-0b68f300-0326-11eb-93d0-4eb758123c3b.png">
+<img src="https://user-images.githubusercontent.com/13544631/94682967-0b68f300-0326-11eb-93d0-4eb758123c3b.png" align="right">
+</p>
 
-
+<p>
 Regarding agent rules, they are defned in the package *agents.rules.\**.
+
+<img src="https://user-images.githubusercontent.com/13544631/94682967-0b68f300-0326-11eb-93d0-4eb758123c3b.png" align="right">
+</p>
